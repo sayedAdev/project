@@ -37,7 +37,7 @@ export function TeamSection() {
         <PanelHead num="02" title="الفريق والخطة" summary="خمسة أعضاء، مهمة عملية لكل واحد، وكل مهمة مرتبطة بمحور." />
         <div className="nrdz-grid">
             {members.map((member, index) => <div className="nrdz-member" key={member.name}>
-                <div className="nrdz-avatar" aria-hidden="true">{['س', 'م', 'م', 'أ', 'ي'][index]}</div>
+                <div className="nrdz-avatar" aria-hidden="true">{['س', 'أ', 'ي', 'ي', 'م'][index]}</div>
                 <div>
                     <div className="nrdz-member-name">{member.name}</div>
                     <div className="nrdz-member-tag">{member.short}</div>
