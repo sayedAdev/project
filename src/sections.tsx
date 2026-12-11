@@ -1,5 +1,5 @@
 import { BarChart, TextLink } from './kit';
-import { crud, goals, hypothesis, inferences, limits, members, metrics, persona, project, qualitative, recommendations, sources, timeline } from './content';
+import { crud, goals, hypothesis, inferences, limits, members, metrics, persona, project, qualitative, recommendations, sources } from './content';
 import { CarDemo, Card, Compare, CrapDemo, CrapList, Curriculum, CycleDiagram, DataFlow, JourneyStepper, LabDemo, MetricPicker, PanelHead, PdcaLoop, Rows, Stat, SubQuestions, Why, Wireframe, fileHref } from './ui';
 
 const stageNames = ['البداية', 'دورة 1', 'دورة 2', 'دورة 3'];
@@ -34,7 +34,7 @@ export function QuestionSection() {
 
 export function TeamSection() {
     return <section className="nrdz-panel">
-        <PanelHead num="02" title="الفريق والخطة" summary="خمسة أعضاء، مهمة عملية لكل واحد، وخطة زمنية من ديسمبر لحد مارس." />
+        <PanelHead num="02" title="الفريق والخطة" summary="خمسة أعضاء، مهمة عملية لكل واحد، وكل مهمة مرتبطة بمحور." />
         <div className="nrdz-grid">
             {members.map((member, index) => <div className="nrdz-member" key={member.name}>
                 <div className="nrdz-avatar" aria-hidden="true">{['س', 'م', 'م', 'أ', 'ي'][index]}</div>
@@ -53,14 +53,6 @@ export function TeamSection() {
             { key: 'المدرسة', values: [project.school] },
             { key: 'الإدارة التعليمية', values: [project.admin] },
         ]} />
-
-        <h3 className="nrdz-h3">الخطة الزمنية</h3>
-        <div className="nrdz-timeline">
-            {timeline.map((item) => <div className="nrdz-tl-item" key={item.date}>
-                <div className="nrdz-tl-date">{item.date}</div>
-                <div className="nrdz-tl-work">{item.work}</div>
-            </div>)}
-        </div>
         <Curriculum id="team" />
     </section>;
 }
@@ -230,15 +222,11 @@ export function InferenceSection() {
 
 export function SourcesSection() {
     return <section className="nrdz-panel">
-        <PanelHead num="10" title="المصادر والتحميل" summary="المراجع اللي اعتمدنا عليها، وملف البحث كامل، وكود الموقع." />
+        <PanelHead num="10" title="المصادر والتحميل" summary="المراجع اللي اعتمدنا عليها، وملف البحث كامل." />
         <div className="nrdz-downloads">
             <a className="nrdz-btn nrdz-btn--primary nrdz-btn--download" href={fileHref('nrdz-research.pdf')}>
                 <span style={{ fontFamily: 'var(--display)', fontSize: 15 }}>تحميل البحث كامل</span>
                 <span>PDF · 9 صفحات</span>
-            </a>
-            <a className="nrdz-btn nrdz-btn--download" href={fileHref('nrdz-source.zip')}>
-                <span style={{ fontFamily: 'var(--display)', fontSize: 15 }}>كود الموقع</span>
-                <span>ZIP</span>
             </a>
         </div>
         <div className="nrdz-sources">

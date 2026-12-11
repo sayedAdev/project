@@ -1,13 +1,9 @@
 import type { ReactNode } from 'react';
 
-/* بدائل محلية لمكوّنات الاستضافة، عشان المشروع يشتغل لوحده بـ React عادي */
+/* مكوّنات صغيرة مشتركة */
 
 export function FileCard({ children, lang, dir }: { children: ReactNode; lang?: string; dir?: 'rtl' | 'ltr' }) {
     return <div className="file-card" lang={lang} dir={dir}>{children}</div>;
-}
-
-export function Closing({ children }: { children: ReactNode }) {
-    return <p className="file-closing">{children}</p>;
 }
 
 export function TextLink({ href, children }: { href: string; children: ReactNode }) {

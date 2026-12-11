@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
-import { Closing, FileCard } from './kit';
+import { FileCard } from './kit';
 import { project, sections } from './content';
 import type { SectionId } from './content';
 import { fileHref } from './ui';
@@ -111,7 +111,7 @@ export function App() {
                 <div>الموقع ملخص تفاعلي للبحث. ملف الـ PDF فيه النسخة المكتوبة كاملة.</div>
             </div>
 
-            <Closing>مفيش أي بيانات بتتسجل من الصفحة دي. كل التفاعل بيحصل على جهازك.</Closing>
+            <div className="nrdz-credit" dir="ltr">{'<Dev = "Sayed">'}</div>
         </div>
     </FileCard>;
 }
