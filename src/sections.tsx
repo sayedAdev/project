@@ -235,7 +235,6 @@ export function SourcesSection() {
                 <span>{source.note}</span>
             </div>)}
         </div>
-        <Why label="إزاي تقرا الموقع ده">كل محور في صفحة لوحده. لو بتشرح قدام الفصل، امشي بالترتيب من 01 لـ 10، وكل صفحة فيها فكرة واحدة وأرقامها. ملف الـ PDF هو نفس البحث مكتوب كنص كامل.</Why>
         <Curriculum id="sources" />
     </section>;
 }
